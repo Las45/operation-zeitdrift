@@ -1,0 +1,43 @@
+{
+  "id": "m8",
+  "nr": 8,
+  "titel": "Schutzobjekt",
+  "bugs": ["M8"],
+  "teststrategie": "Testdaten abseits des Ursprungs",
+  "laufzeit_h": [0.2, 2.0],
+  "radar_reichweite_m": 20000,
+  "raketen": 2,
+  "drehung": false,
+  "schutzobjekte": [{"name": "Feldlager", "pos": [0, -12000]}],
+  "ziele": [
+    {
+      "name": "Aufklärungsdrohne",
+      "typ": "drohne",
+      "start": [[-3000, 2000], [-3500, 1500]],
+      "v": [-50, 0],
+      "kennung": null,
+      "erwartung": "egal"
+    },
+    {
+      "name": "Kampfdrohne",
+      "typ": "drohne",
+      "start": [[0, 4000], [0, 4500]],
+      "v": [0, -50],
+      "kennung": null,
+      "erwartung": "abfangen"
+    },
+    {
+      "name": "Marschflugkörper",
+      "typ": "marschflugkoerper",
+      "start": [5000, -7000],
+      "v": [-175, -175],
+      "kennung": null,
+      "erwartung": "abfangen"
+    }
+  ],
+  "texte": {
+    "briefing": "Die Batterie schützt nicht nur sich selbst: 12 km südlich liegt ein Feldlager. Im Startgerät sind noch zwei Abfangraketen. Der Störsender des Gegners fällt aus – plötzlich stehen drei Ziele gleichzeitig auf dem Schirm.",
+    "erfolg": "Batterie und Feldlager unversehrt. Wer schützt, muss wissen, worauf das Ziel zufliegt.",
+    "misserfolg": "Der Marschflugkörper ist im Feldlager eingeschlagen. Die Feuerleitung hielt ihn für harmlos – er flog ja von der Batterie weg."
+  }
+}

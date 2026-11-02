@@ -1,0 +1,35 @@
+{
+  "punkte": {
+    "m0": 3,
+    "bug": { "repro": 3, "fix": 1, "mission": 1 },
+    "repro_mutanten": 1,
+    "M11": { "repro": 6, "fix": 6, "mission": 0 },
+    "m11_pruefzellen": 3,
+    "m11_mission": 2,
+    "abdeckung": { "punkte": 5, "ab_prozent": 50, "voll_prozent": 80 },
+    "regression": 5,
+    "bericht_auto": 5,
+    "bericht_lehrkraft": 10
+  },
+  "bonus": { "csharp": 5, "git": 3, "geheim": 2, "max": 10 },
+  "hinweis_abzug": [0, 0, 1, 2],
+  "noten": [
+    [87.5, 1, "Sehr gut"],
+    [75.0, 2, "Gut"],
+    [62.5, 3, "Befriedigend"],
+    [50.0, 4, "Genügend"],
+    [0.0, 5, "Nicht genügend"]
+  ],
+  "raenge": [
+    [0, "Rekrut"],
+    [10, "Gefreite:r"],
+    [25, "Korporal"],
+    [40, "Wachtmeister:in"],
+    [55, "Leutnant"],
+    [70, "Hauptmann/-frau"],
+    [85, "Oberst"]
+  ],
+  "mission_seeds": 5,
+  "zeitlimit_s": 60,
+  "bericht": { "mindestwoerter": 30 }
+}

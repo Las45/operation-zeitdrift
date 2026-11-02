@@ -1,0 +1,53 @@
+{
+  "id": "m9",
+  "nr": 9,
+  "titel": "Spuren",
+  "bugs": ["M9a", "M9b"],
+  "teststrategie": "Zustands- und Isolationstest",
+  "laufzeit_h": [0.2, 2.0],
+  "radar_reichweite_m": 30000,
+  "raketen": 4,
+  "drehung": true,
+  "ziele": [
+    {
+      "name": "Flugzeug Alpha",
+      "typ": "flugzeug",
+      "start": [0, -15000],
+      "v": [0, 250],
+      "kennung": null,
+      "erwartung": "abfangen"
+    },
+    {
+      "name": "Eigene Patrouille",
+      "typ": "flugzeug",
+      "start": [-18000, 20000],
+      "v": [250, 0],
+      "kennung": "FREUND",
+      "erwartung": "nicht_beschiessen",
+      "manoever": [{ "nach_erfassung_s": 12, "v": [0, -250] }]
+    },
+    {
+      "name": "Flugzeug Charlie",
+      "typ": "flugzeug",
+      "start": [18500, 20000],
+      "v": [-250, 0],
+      "kennung": null,
+      "erwartung": "abfangen",
+      "manoever": [{ "nach_erfassung_s": 14, "v": [-150, -200] }]
+    },
+    {
+      "name": "Flugzeug Delta",
+      "typ": "flugzeug",
+      "start": [0, -22500],
+      "v": [0, 250],
+      "erscheint_s": 20,
+      "kennung": null,
+      "erwartung": "abfangen"
+    }
+  ],
+  "texte": {
+    "briefing": "Viel Verkehr im Sektor: feindliche Flugzeuge im Anflug, dazwischen eine eigene Patrouille. Ein Feind fliegt erst an uns vorbei und dreht dann ein – ein klassisches Täuschungsmanöver. Behalte jede Spur im Blick.",
+    "erfolg": "Alle Flugzeuge abgefangen. Jede Spur an ihrem Platz.",
+    "misserfolg": "Die Spuren sind durcheinandergeraten: Ziele wurden vertauscht oder verloren, mindestens ein Flugzeug ist durchgekommen."
+  }
+}

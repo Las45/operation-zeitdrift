@@ -1,0 +1,90 @@
+{
+  "id": "letzte_schicht",
+  "nr": 12,
+  "titel": "Letzte Schicht",
+  "geheim": true,
+  "bugs": [],
+  "laufzeit_h": 100,
+  "radar_reichweite_m": 60000,
+  "raketen": 8,
+  "drehung": true,
+  "ziele": [
+    {
+      "name": "Scud",
+      "typ": "scud",
+      "v": [[0, -1700], [0, -1725]],
+      "anflug_s": [30, 34],
+      "erscheint_s": 25,
+      "kennung": null,
+      "erwartung": "abfangen"
+    },
+    {
+      "name": "Flugzeug Bravo",
+      "typ": "flugzeug",
+      "start": [-18000, 20000],
+      "v": [250, 0],
+      "kennung": null,
+      "erwartung": "abfangen",
+      "manoever": [{ "nach_erfassung_s": 12, "v": [150, -200] }]
+    },
+    {
+      "name": "Flugzeug Charlie",
+      "typ": "flugzeug",
+      "start": [18500, 20000],
+      "v": [-250, 0],
+      "kennung": null,
+      "erwartung": "abfangen",
+      "manoever": [{ "nach_erfassung_s": 12, "v": [-150, -200] }]
+    },
+    { "name": "Drohne 1", "typ": "drohne", "start": [0, -6000], "v": [0, 50], "kennung": null, "erwartung": "abfangen" },
+    { "name": "Drohne 2", "typ": "drohne", "start": [6000, 0], "v": [-50, 0], "kennung": null, "erwartung": "abfangen" },
+    {
+      "name": "Drohne 3",
+      "typ": "drohne",
+      "start": [-6000, 0],
+      "v": [50, 0],
+      "erscheint_s": 20,
+      "kennung": null,
+      "erwartung": "abfangen"
+    },
+    {
+      "name": "Zivilflugzeug",
+      "typ": "zivilflugzeug",
+      "start": [-16000, -9000],
+      "v": [250, 0],
+      "kennung": ["zivil ", "Zivil"],
+      "erwartung": "nicht_beschiessen"
+    },
+    {
+      "name": "Eigener Jäger",
+      "typ": "flugzeug",
+      "start": [12000, -14000],
+      "v": [-150, 200],
+      "kennung": ["Freund", "freund "],
+      "erwartung": "nicht_beschiessen"
+    },
+    {
+      "name": "Täuschkörper 1",
+      "typ": "taeuschkoerper",
+      "start": [14000, 9000],
+      "v": [-200, 0],
+      "taeuschkoerper": true,
+      "kennung": null,
+      "erwartung": "nicht_beschiessen"
+    },
+    {
+      "name": "Täuschkörper 2",
+      "typ": "taeuschkoerper",
+      "start": [-14000, -15000],
+      "v": [200, 0],
+      "taeuschkoerper": true,
+      "kennung": null,
+      "erwartung": "nicht_beschiessen"
+    }
+  ],
+  "texte": {
+    "briefing": "Letzte Schicht. 100 Stunden Laufzeit. Alles kommt gleichzeitig: Drohnen, Flugzeuge, Täuschkörper, ein Zivilflugzeug, ein eigener Jäger – und eine Scud. Zeig, dass deine Feuerleitung jetzt hält.",
+    "erfolg": "Letzte Schicht überstanden. Jede Entscheidung richtig. Du hast die Batterie repariert.",
+    "misserfolg": "Die letzte Schicht ist schiefgegangen. Schau ins Einsatzprotokoll: Welche Entscheidung war falsch?"
+  }
+}

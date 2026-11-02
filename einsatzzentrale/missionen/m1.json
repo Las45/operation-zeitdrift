@@ -1,0 +1,25 @@
+{
+  "id": "m1",
+  "nr": 1,
+  "titel": "Erster Kontakt",
+  "bugs": ["M1"],
+  "teststrategie": "Unit-Test mit bekannten Wertepaaren",
+  "laufzeit_h": [0.2, 2.0],
+  "radar_reichweite_m": 5000,
+  "raketen": 4,
+  "ziele": [
+    {
+      "name": "Drohne",
+      "typ": "drohne",
+      "v": [[0, -50], [0, 50]],
+      "anflug_s": [102, 116],
+      "kennung": null,
+      "erwartung": "abfangen"
+    }
+  ],
+  "texte": {
+    "briefing": "Willkommen in der Batterie, Techniker:in. Eine einzelne Drohne nähert sich – langsam, tief, harmlos aussehend. Eigentlich eine Routineübung. Eigentlich.",
+    "erfolg": "Drohne abgefangen. Erster Kontakt bestanden. Die Batterie hat dich bemerkt.",
+    "misserfolg": "Die Drohne ist durchgekommen. Das Suchfenster lag hunderte Meter neben ihr – die Feuerleitung hat sie für einen Fehlalarm gehalten."
+  }
+}

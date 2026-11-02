@@ -1,0 +1,46 @@
+{
+  "id": "m3",
+  "nr": 3,
+  "titel": "Von Osten",
+  "bugs": [
+    "M3"
+  ],
+  "teststrategie": "Äquivalenzklassen (Flugrichtungen), subTest",
+  "laufzeit_h": [
+    0.2,
+    2.0
+  ],
+  "radar_reichweite_m": 10000,
+  "raketen": 4,
+  "ziele": [
+    {
+      "name": "Flugzeug",
+      "typ": "flugzeug",
+      "v": [
+        [
+          -250,
+          0
+        ],
+        [
+          -200,
+          -150
+        ],
+        [
+          -200,
+          150
+        ]
+      ],
+      "anflug_s": [
+        42,
+        52
+      ],
+      "kennung": null,
+      "erwartung": "abfangen"
+    }
+  ],
+  "texte": {
+    "briefing": "Bisher kam alles von Norden oder von Süden. Jetzt kommt ein Flugzeug aus einer Richtung, aus der noch nie etwas kam: von Osten.",
+    "erfolg": "Flugzeug abgefangen. Egal aus welcher Richtung – die Batterie schaut jetzt richtig hin.",
+    "misserfolg": "Das Flugzeug ist durchgekommen. Das Suchfenster lag hinter ihm, als würde es in die falsche Richtung fliegen."
+  }
+}

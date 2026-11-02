@@ -1,0 +1,49 @@
+{
+  "id": "m2",
+  "nr": 2,
+  "titel": "Tiefflieger",
+  "bugs": [
+    "M2"
+  ],
+  "teststrategie": "Grenzwertanalyse",
+  "laufzeit_h": [
+    0.2,
+    2.0
+  ],
+  "radar_reichweite_m": 10000,
+  "raketen": 4,
+  "drehung": [
+    0,
+    2
+  ],
+  "ziele": [
+    {
+      "name": "Marschflugkörper",
+      "typ": "marschflugkoerper",
+      "v": [
+        0,
+        -250
+      ],
+      "anflug_s": [
+        44,
+        60
+      ],
+      "kennung": null,
+      "erwartung": "abfangen",
+      "manoever": [
+        {
+          "nach_erfassung_s": 0,
+          "v": [
+            0,
+            -375
+          ]
+        }
+      ]
+    }
+  ],
+  "texte": {
+    "briefing": "Ein Marschflugkörper im Tiefflug. Kaum erfasst, zündet er den Endanflug und wird schneller. Die Feuerleitung muss ihn trotzdem im Suchfenster finden.",
+    "erfolg": "Marschflugkörper abgefangen. Knapp – aber knapp drin ist drin.",
+    "misserfolg": "Der Marschflugkörper ist durchgekommen. Er war genau am Rand des Suchfensters – und wurde verworfen."
+  }
+}

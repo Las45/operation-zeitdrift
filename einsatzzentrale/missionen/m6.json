@@ -1,0 +1,22 @@
+{
+  "id": "m6",
+  "nr": 6,
+  "titel": "Schwarm",
+  "bugs": ["M6"],
+  "teststrategie": "Vollständigkeitstest",
+  "laufzeit_h": [0.2, 2.0],
+  "radar_reichweite_m": 4500,
+  "raketen": 4,
+  "anflug_s": [92, 110],
+  "ziele": [
+    { "name": "Drohne Nord", "typ": "drohne", "v": [0, -50], "kennung": null, "erwartung": "abfangen" },
+    { "name": "Drohne Ost", "typ": "drohne", "v": [-50, 0], "kennung": null, "erwartung": "abfangen" },
+    { "name": "Drohne Süd", "typ": "drohne", "v": [0, 50], "kennung": null, "erwartung": "abfangen" },
+    { "name": "Drohne West", "typ": "drohne", "v": [50, 0], "kennung": null, "erwartung": "abfangen" }
+  ],
+  "texte": {
+    "briefing": "Vier Drohnen, vier Richtungen, gleichzeitig. Vier Abfangraketen sind geladen. Das geht sich genau aus – wenn die Feuerleitung keine vergisst.",
+    "erfolg": "Alle vier Drohnen abgefangen. Schwarmjäger:in!",
+    "misserfolg": "Nicht alle Drohnen wurden bekämpft – einige wurden an die Nachbarbatterie übergeben, obwohl noch Raketen da waren."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "m5",
+  "nr": 5,
+  "titel": "Vogelzug",
+  "bugs": ["M5"],
+  "teststrategie": "Entscheidungstabelle",
+  "laufzeit_h": [0.2, 2.0],
+  "radar_reichweite_m": 15000,
+  "raketen": 4,
+  "drehung": true,
+  "ziele": [
+    {
+      "name": "Vogel 1",
+      "typ": "vogel",
+      "start": [[-4000, 3000], [-4500, 2500]],
+      "v": [25, 0],
+      "kennung": null,
+      "erwartung": "nicht_beschiessen"
+    },
+    {
+      "name": "Vogel 2",
+      "typ": "vogel",
+      "start": [[3000, 5000], [3500, 4500]],
+      "v": [0, -25],
+      "kennung": null,
+      "erwartung": "nicht_beschiessen"
+    },
+    {
+      "name": "Vogel 3",
+      "typ": "vogel",
+      "start": [[5000, -3000], [4500, -3500]],
+      "v": [-25, 0],
+      "kennung": null,
+      "erwartung": "nicht_beschiessen"
+    },
+    {
+      "name": "Marschflugkörper",
+      "typ": "marschflugkoerper",
+      "radarquerschnitt_m2": 0.05,
+      "v": [0, -250],
+      "anflug_s": [64, 76],
+      "kennung": null,
+      "erwartung": "abfangen"
+    }
+  ],
+  "texte": {
+    "briefing": "Ein Vogelzug zieht über die Stellung, das Radar zeigt viele kleine Echos. Die neue Klassifizierung soll Vögel aussortieren, damit keine Rakete verschwendet wird. Zwischen den Vögeln kommt aber etwas Schnelleres.",
+    "erfolg": "Vögel verschont, Marschflugkörper abgefangen. Klein heißt nicht harmlos.",
+    "misserfolg": "Die Feuerleitung hat den Marschflugkörper als Vogel eingestuft. Er ist eingeschlagen."
+  }
+}

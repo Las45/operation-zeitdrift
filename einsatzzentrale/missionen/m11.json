@@ -1,0 +1,26 @@
+{
+  "id": "m11",
+  "nr": 11,
+  "titel": "Dhahran",
+  "bugs": ["M11"],
+  "teststrategie": "Log-Analyse, Test-Orakel (Fraction), Toleranzen, Dauerlauftest",
+  "laufzeit_h": 100,
+  "radar_reichweite_m": 38000,
+  "raketen": 4,
+  "drehung": true,
+  "ziele": [
+    {
+      "name": "Scud",
+      "typ": "scud",
+      "v": [[0, -1650], [0, -1675], [0, -1700], [0, -1725], [0, -1750]],
+      "anflug_s": [24, 28],
+      "kennung": null,
+      "erwartung": "abfangen"
+    }
+  ],
+  "texte": {
+    "briefing": "Die Batterie läuft seit 100 Stunden ohne Neustart. Das Radar meldet einen Start: Scud. Geschwindigkeit fast 1.700 Meter pro Sekunde. Dir bleiben weniger als 30 Sekunden.",
+    "erfolg": "Scud abgefangen. Die Uhr läuft jetzt richtig.",
+    "misserfolg": "Die Scud ist eingeschlagen. Die Feuerleitung hat sie gesehen – und als Fehlalarm verworfen. Das Suchfenster lag hunderte Meter daneben."
+  }
+}

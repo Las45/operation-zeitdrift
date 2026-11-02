@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+csharp/**/bin/
+csharp/**/obj/
+einsatzzentrale/.einsatz/fortschritt.json
+einsatzzentrale/.einsatz/simulator.log
+einsatzzentrale/.einsatz/einstellungen.json
+abschlussbericht.html
+abgabe_*.zip

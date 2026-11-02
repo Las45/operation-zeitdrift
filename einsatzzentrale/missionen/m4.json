@@ -1,0 +1,67 @@
+{
+  "id": "m4",
+  "nr": 4,
+  "titel": "Nicht schießen!",
+  "bugs": [
+    "M4"
+  ],
+  "teststrategie": "Negativtest",
+  "laufzeit_h": [
+    0.2,
+    2.0
+  ],
+  "radar_reichweite_m": 25000,
+  "raketen": 4,
+  "drehung": true,
+  "ziele": [
+    {
+      "name": "Zivilflugzeug",
+      "typ": "zivilflugzeug",
+      "start": [
+        [
+          -26000,
+          8000
+        ],
+        [
+          -26000,
+          -8000
+        ]
+      ],
+      "v": [
+        250,
+        0
+      ],
+      "kennung": [
+        "Zivil",
+        "zivil",
+        "Zivil "
+      ],
+      "erwartung": "nicht_beschiessen"
+    },
+    {
+      "name": "Drohne",
+      "typ": "drohne",
+      "v": [
+        [
+          0,
+          50
+        ],
+        [
+          0,
+          -50
+        ]
+      ],
+      "anflug_s": [
+        512,
+        530
+      ],
+      "kennung": null,
+      "erwartung": "abfangen"
+    }
+  ],
+  "texte": {
+    "briefing": "Ein Linienflugzeug kreuzt unseren Sektor, sein Transponder meldet sich als ziviles Luftfahrzeug. Gleichzeitig taucht eine Drohne auf. Bekämpfe die Drohne. Und nur die Drohne.",
+    "erfolg": "Drohne abgefangen, Zivilflugzeug unbehelligt. Manchmal ist die wichtigste Entscheidung, nicht zu schießen.",
+    "misserfolg": "Die Batterie hat eine Abfangrakete auf das Zivilflugzeug gestartet. Übung abgebrochen."
+  }
+}

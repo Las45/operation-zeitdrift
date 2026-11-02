@@ -1,0 +1,34 @@
+{
+  "id": "m7",
+  "nr": 7,
+  "titel": "Wer zuerst?",
+  "bugs": ["M7"],
+  "teststrategie": "Reihenfolge-/Sortiertest",
+  "laufzeit_h": [0.2, 2.0],
+  "radar_reichweite_m": 20000,
+  "raketen": 1,
+  "drehung": true,
+  "ziele": [
+    {
+      "name": "Aufklärungsdrohne",
+      "typ": "drohne",
+      "start": [[-6000, 4000], [6000, 4000]],
+      "v": [[50, 0], [-50, 0]],
+      "kennung": null,
+      "erwartung": "egal"
+    },
+    {
+      "name": "Marschflugkörper",
+      "typ": "marschflugkoerper",
+      "v": [0, -250],
+      "anflug_s": [40, 56],
+      "kennung": null,
+      "erwartung": "abfangen"
+    }
+  ],
+  "texte": {
+    "briefing": "Nur noch eine Abfangrakete im Startgerät. Zwei Ziele: eine Aufklärungsdrohne, die an uns vorbeizieht, und ein Marschflugkörper, der direkt auf uns zuhält. Eine Rakete, eine Entscheidung.",
+    "erfolg": "Richtig entschieden: Der Marschflugkörper ist abgefangen, die Drohne zieht vorbei. Das gefährlichste Ziel zuerst.",
+    "misserfolg": "Die letzte Rakete ging auf die Drohne. Der Marschflugkörper ist eingeschlagen."
+  }
+}

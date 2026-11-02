@@ -1,0 +1,26 @@
+{
+  "id": "m10",
+  "nr": 10,
+  "titel": "Nachtschicht",
+  "bugs": ["M10"],
+  "teststrategie": "Fake-Uhr mit unittest.mock, Grenzwert am Überlauf",
+  "laufzeit_vor_ueberlauf_ticks": [1, 9],
+  "radar_reichweite_m": 20000,
+  "raketen": 4,
+  "drehung": true,
+  "ziele": [
+    {
+      "name": "Marschflugkörper",
+      "typ": "marschflugkoerper",
+      "v": [[0, -250], [150, -200], [-150, -200]],
+      "anflug_s": [44, 56],
+      "kennung": null,
+      "erwartung": "abfangen"
+    }
+  ],
+  "texte": {
+    "briefing": "Die Batterie läuft seit über einem Tag ohne Neustart. Es ist ruhig. Zu ruhig. Kurz nach Mitternacht meldet das Radar einen Marschflugkörper.",
+    "erfolg": "Marschflugkörper abgefangen. Die Uhr hat die Nacht überstanden.",
+    "misserfolg": "Der Marschflugkörper ist durchgekommen. Im Moment der Prüfung ist die Systemzeit gesprungen – das Suchfenster war plötzlich ganz woanders."
+  }
+}

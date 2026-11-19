@@ -18,9 +18,6 @@ from uebungsplatz.notenrechner import note, note_fuer_punkte, prozent
 
 class TestNotenrechner(unittest.TestCase):
     def test_noten(self):
-        #(100-50) / 4 = 12.5%
-        #
-        #
         with self.assertRaises(ValueError):
             note(100.1)
         with self.assertRaises(ValueError):
@@ -38,10 +35,27 @@ class TestNotenrechner(unittest.TestCase):
             self.assertEqual(note(i), 5)
 
     def test_prozent(self):
-        self.assertEqual(prozent(40, 80), 40/80*100)
+        with self.assertRaises(ValueError):
+            prozent(-5, 80)
+        with self.assertRaises(ValueError):
+                    prozent(90, 80)
+        for x in range(80):
+            self.assertEqual(prozent(x, 80), round(x/80*100, 1))
 
     def test_note_fuer_punkte(self):
+        with self.assertRaises(ValueError):
+            note_fuer_punkte(90, 80)
+        with self.assertRaises(ValueError):
+                    note_fuer_punkte(-10, 80)
+        self.assertEqual(note_fuer_punkte(74,80), 1)
+        self.assertEqual(note_fuer_punkte(80,80), 1)
+        self.assertEqual(note_fuer_punkte(64,80), 2)
+        self.assertEqual(note_fuer_punkte(65,80), 2)
+        self.assertEqual(note_fuer_punkte(54,80), 3)
+        self.assertEqual(note_fuer_punkte(53,80), 3)
         self.assertEqual(note_fuer_punkte(40,80), 4)
+        for y in range(40):
+            self.assertEqual(note_fuer_punkte(y, 80), 5)
 
 
 if __name__ == "__main__":

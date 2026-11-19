@@ -22,10 +22,8 @@ if __name__ == "__main__":  # Datei direkt gestartet (z. B. Run-Knopf in VS Code
 
 class TestM1ErsterKontakt(unittest.TestCase):
     def test_fehler_reproduzieren(self):
-        # < TODO > Arrange: Eingabe festlegen
-        # < TODO > Act:     die verdächtige Funktion aufrufen
-        # < TODO > Assert:  mit dem Wert vergleichen, der richtig wäre (msg= hilft beim Lesen)
-        pass
+        from feuerleitung import einheiten
+        self.assertAlmostEqual(einheiten.kmh_zu_ms(180), 50)
 
 
 if __name__ == "__main__":

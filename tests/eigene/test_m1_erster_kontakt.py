@@ -23,8 +23,14 @@ if __name__ == "__main__":  # Datei direkt gestartet (z. B. Run-Knopf in VS Code
 class TestM1ErsterKontakt(unittest.TestCase):
     def test_fehler_reproduzieren(self):
         from feuerleitung import einheiten
-        self.assertAlmostEqual(einheiten.kmh_zu_ms(180), 50)
-
+        for x in range(200):
+            self.assertAlmostEqual(einheiten.kmh_zu_ms(x), x/3.6)
+        for y in range(200):
+            self.assertAlmostEqual(einheiten.km_zu_m(y), y*1000)
+        for b in range(2000):
+            self.assertAlmostEqual(einheiten.m_zu_km(b), b/1000)
+        for n in range(200):
+            self.assertAlmostEqual(einheiten.ms_zu_kmh(n), n*3.6)
 
 if __name__ == "__main__":
     unittest.main()

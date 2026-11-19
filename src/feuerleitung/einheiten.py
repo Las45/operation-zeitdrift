@@ -3,12 +3,12 @@
 
 def kmh_zu_ms(kmh: float) -> float:
     """Rechnet km/h in m/s um."""
-    return kmh * 3600 / 1000
+    return kmh /3.6
 
 
 def ms_zu_kmh(ms: float) -> float:
     """Rechnet m/s in km/h um."""
-    return ms * 3600 / 1000
+    return ms * 3.6
 
 
 def km_zu_m(km: float) -> float:

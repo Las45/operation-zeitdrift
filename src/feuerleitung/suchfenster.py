@@ -15,7 +15,9 @@ from feuerleitung.parameter import AUFLOESUNG_M, FENSTER_HALBE_BREITE_ZELLEN
 def bewegungsvektor(meldung: Radarmeldung) -> tuple[float, float]:
     """Geschwindigkeit des Ziels in m/s als (vx, vy); vx nach Osten, vy nach Norden."""
     v = einheiten.kmh_zu_ms(meldung.geschwindigkeit_kmh)
-    winkel = math.radians(90 + meldung.kurs_grad)  # Kurs → mathematischer Winkel
+    winkel = math.radians(90 - meldung.kurs_grad)  # Kurs → mathematischer Winkel
+    print(v)
+    print(winkel)
     return v * math.cos(winkel), v * math.sin(winkel)
 
 

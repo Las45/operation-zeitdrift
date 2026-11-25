@@ -17,15 +17,21 @@ if __name__ == "__main__":  # Datei direkt gestartet (z. B. Run-Knopf in VS Code
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
     import tests  # noqa: F401  (macht src/ und einsatzzentrale/ importierbar)
 
-# < TODO > Importiere, was du testen willst, z. B.:  from feuerleitung import <modul>
+from feuerleitung import suchfenster
+from feuerleitung import meldung
 
 
 class TestM3VonOsten(unittest.TestCase):
     def test_fehler_reproduzieren(self):
-        # < TODO > Arrange: Eingabe festlegen
-        # < TODO > Act:     die verdächtige Funktion aufrufen
-        # < TODO > Assert:  mit dem Wert vergleichen, der richtig wäre (msg= hilft beim Lesen)
-        pass
+        meldungb = meldung.Radarmeldung(4000, 0, 180, 90)
+        x, y = suchfenster.bewegungsvektor(meldungb)
+        self.assertAlmostEqual(x, 50)
+        self.assertAlmostEqual(y, 0)
+
+        meldungb = meldung.Radarmeldung(2000, 10, 200, 100)
+        x, y = suchfenster.bewegungsvektor(meldungb)
+        self.assertAlmostEqual(x, 55.55, delta=1)
+        self.assertAlmostEqual(y, -9.64, delta=1)
 
 
 if __name__ == "__main__":

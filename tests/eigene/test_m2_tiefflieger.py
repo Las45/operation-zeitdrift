@@ -17,16 +17,18 @@ if __name__ == "__main__":  # Datei direkt gestartet (z. B. Run-Knopf in VS Code
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
     import tests  # noqa: F401  (macht src/ und einsatzzentrale/ importierbar)
 
-# < TODO > Importiere, was du testen willst, z. B.:  from feuerleitung import <modul>
-
 
 class TestM2Tiefflieger(unittest.TestCase):
     def test_fehler_reproduzieren(self):
-        # < TODO > Arrange: Eingabe festlegen
-        # < TODO > Act:     die verdächtige Funktion aufrufen
-        # < TODO > Assert:  mit dem Wert vergleichen, der richtig wäre (msg= hilft beim Lesen)
-        pass
+        from feuerleitung import suchfenster
+        mitte = suchfenster.Punkt(0,0)
+        self.assertTrue(suchfenster.im_fenster(suchfenster.Punkt(-125,-125), mitte))
+        self.assertTrue(suchfenster.im_fenster(suchfenster.Punkt(0,-125), mitte))
+        self.assertTrue(suchfenster.im_fenster(suchfenster.Punkt(-125,0), mitte))
+        self.assertTrue(suchfenster.im_fenster(suchfenster.Punkt(125,125), mitte))
+        self.assertTrue(suchfenster.im_fenster(suchfenster.Punkt(0,0), mitte))
 
+        self.assertFalse(suchfenster.im_fenster(suchfenster.Punkt(140, 140), mitte))
 
 if __name__ == "__main__":
     unittest.main()

@@ -41,6 +41,6 @@ def im_fenster(messung: Punkt, mitte: Punkt) -> bool:
     """True, wenn die Messung im Suchfenster um mitte liegt (Rand gehört dazu)."""
     dx, dy = abweichung_zellen(messung, mitte)
     return (
-        abs(dx) < FENSTER_HALBE_BREITE_ZELLEN
-        and abs(dy) < FENSTER_HALBE_BREITE_ZELLEN
+        abs(dx) <= FENSTER_HALBE_BREITE_ZELLEN
+        and abs(dy) <= FENSTER_HALBE_BREITE_ZELLEN
     )

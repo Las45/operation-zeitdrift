@@ -14,9 +14,9 @@ def einstufen(kennung: str | None) -> str:
     if kennung is None:
         return FEIND
     antwort = kennung.strip()
-    if antwort == FREUND:
+    if antwort.upper() == FREUND:
         return FREUND
-    if antwort == ZIVIL:
+    if antwort.upper() == ZIVIL:
         return ZIVIL
     return FEIND
 

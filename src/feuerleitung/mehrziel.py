@@ -59,8 +59,9 @@ def zuweisen(ziele: list[Track], startgeraet: Startgeraet) -> list[Track]:
 
     Liefert die Ziele, für die keine Rakete mehr frei war.
     """
+    ziele_copy = ziele.copy()
     for ziel in ziele:
         if startgeraet.raketen > 0:
             startgeraet.starte(ziel)
-            ziele.remove(ziel)
-    return ziele
+            ziele_copy.remove(ziel)
+    return ziele_copy

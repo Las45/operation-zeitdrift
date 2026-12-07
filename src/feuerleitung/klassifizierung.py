@@ -23,11 +23,11 @@ VOGEL_BIS_M2 = 0.1
 def klassifiziere(meldung: Radarmeldung) -> str:
     """Stuft ein Ziel nach Geschwindigkeit und Radarquerschnitt ein."""
     kmh = meldung.geschwindigkeit_kmh
-    if meldung.radarquerschnitt_m2 < VOGEL_BIS_M2:
-        return VOGEL
-    elif kmh >= RAKETE_AB_KMH:
+    if kmh >= RAKETE_AB_KMH:
         return RAKETE
     elif kmh >= FLUGKOERPER_AB_KMH:
         return FLUGKOERPER
+    elif meldung.radarquerschnitt_m2 < VOGEL_BIS_M2:
+        return VOGEL
     else:
         return DROHNE

@@ -17,15 +17,20 @@ if __name__ == "__main__":  # Datei direkt gestartet (z. B. Run-Knopf in VS Code
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
     import tests  # noqa: F401  (macht src/ und einsatzzentrale/ importierbar)
 
-# < TODO > Importiere, was du testen willst, z. B.:  from feuerleitung import <modul>
-
-
+from feuerleitung.systemzeit import Systemuhr
+from unittest import mock
 class TestM10Nachtschicht(unittest.TestCase):
     def test_fehler_reproduzieren(self):
-        # < TODO > Arrange: Eingabe festlegen
-        # < TODO > Act:     die verdächtige Funktion aufrufen
-        # < TODO > Assert:  mit dem Wert vergleichen, der richtig wäre (msg= hilft beim Lesen)
-        pass
+        faelle = [
+            ([100, 150, 200], [150, 200]),                            
+            ([100, 100], [100]),                                      
+            ([1048571, 1048575, 3, 7], [1048575, 1048579, 1048583]),  
+            ([1048574, 2, 1048573, 1], [1048578, 2097149, 2097153]),
+        ]
+        for uhr_seq, erwartet in faelle:
+            with self.subTest(uhr_seq=uhr_seq):
+                uhr = Systemuhr(mock.Mock(side_effect=uhr_seq))
+                self.assertEqual([uhr.ticks() for _ in erwartet], erwartet)
 
 
 if __name__ == "__main__":

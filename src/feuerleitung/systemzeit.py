@@ -39,6 +39,7 @@ class Systemuhr:
         stand = self._zeitgeber()
         if stand < self._letzter_stand:
             self._ueberlaeufe += 1
+        self._letzter_stand = stand
         return self._ueberlaeufe * REGISTER_UMFANG + stand
 
     def sekunden(self) -> float:

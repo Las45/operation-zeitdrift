@@ -18,7 +18,7 @@ ZEHNTEL = int(0.1 * 2**NACHKOMMA_BITS)
 
 def ticks_zu_sekunden(ticks: int) -> float:
     """Rechnet Ticks (Zehntelsekunden) in Sekunden um."""
-    return ticks * ZEHNTEL / 2**NACHKOMMA_BITS
+    return ticks / TICKS_PRO_SEKUNDE
 
 
 class Systemuhr:

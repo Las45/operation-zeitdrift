@@ -51,7 +51,7 @@ def bedrohung_s(meldung: Radarmeldung, schutzobjekte: list[Punkt] = ()) -> float
 
 def priorisiere(ziele: list[Track], schutzobjekte: list[Punkt] = ()) -> list[Track]:
     """Sortiert die Ziele: das gefährlichste (kürzeste Zeit bis zum Einschlag) zuerst."""
-    return sorted(ziele, key=lambda ziel: entfernung_m(ziel.letzte))
+    return sorted(ziele, key=lambda ziel: bedrohung_s(ziel.letzte))
 
 
 def zuweisen(ziele: list[Track], startgeraet: Startgeraet) -> list[Track]:

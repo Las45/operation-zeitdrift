@@ -34,11 +34,13 @@ def entfernung_m(meldung: Radarmeldung) -> float:
 def zeit_bis_einschlag_s(meldung: Radarmeldung, ziel: Punkt = BATTERIE) -> float:
     """Sekunden, bis das Ziel den Punkt ziel erreicht (sonst die Batterie); math.inf, wenn es
     sich ihm nicht nähert."""
-    d = entfernung_m(meldung)
+    vx, vy = bewegungsvektor(meldung)
+    dx = meldung.x_m - ziel.x_m
+    dy = meldung.y_m - ziel.y_m
+    d = math.hypot(dx, dy)
+    annaeherung = -(dx * vx + dy * vy) / d
     if d == 0:
         return 0.0
-    vx, vy = bewegungsvektor(meldung)
-    annaeherung = -(meldung.x_m * vx + meldung.y_m * vy) / d
     if annaeherung <= 0:
         return math.inf
     return d / annaeherung
@@ -51,7 +53,7 @@ def bedrohung_s(meldung: Radarmeldung, schutzobjekte: list[Punkt] = ()) -> float
 
 def priorisiere(ziele: list[Track], schutzobjekte: list[Punkt] = ()) -> list[Track]:
     """Sortiert die Ziele: das gefährlichste (kürzeste Zeit bis zum Einschlag) zuerst."""
-    return sorted(ziele, key=lambda ziel: bedrohung_s(ziel.letzte))
+    return sorted(ziele, key=lambda ziel: bedrohung_s(ziel.letzte, schutzobjekte))
 
 
 def zuweisen(ziele: list[Track], startgeraet: Startgeraet) -> list[Track]:

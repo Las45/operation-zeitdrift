@@ -26,11 +26,11 @@ class TestM7WerZuerst(unittest.TestCase):
         test1 = [Track(1, Radarmeldung(-5000, 0, 900, 90)), Track(2, Radarmeldung(-5000, 0, 200, 90)),Track(3, Radarmeldung(-5000, 0, 500, 90))]
         test2 = [Track(1, Radarmeldung(5000, 0, 900, 90)), Track(2, Radarmeldung(5000, 0, 200, 90)),Track(3, Radarmeldung(5000, 0, 500, 90))]
         test3 = [Track(1, Radarmeldung(-5000, 0, 900, 90)), Track(2, Radarmeldung(5000, 0, 200, 270)),Track(3, Radarmeldung(0, 5000, 500, 180))]
-        test4 = [Track(1, Radarmeldung(-5000, 0, 900, 90)), Track(2, Radarmeldung(-5000, 0, 200, 90)),Track(3, Radarmeldung(-5000, 0, 500, 90))]
+        test4 = [Track(1, Radarmeldung(-5000, 0, 900, 0)), Track(2, Radarmeldung(-5000, 5000, 200, 90)),Track(3, Radarmeldung(-5000, 100, 500, 90))]
         tests_list = [  (test1, [test1[0], test1[2], test1[1]]),
                         (test2, [test2[0], test2[1], test2[2]]),
                         (test3, [test3[0], test3[2], test3[1]]),
-                        (test4, [test4[0], test4[2], test4[1]])
+                        (test4, [test4[2], test4[1], test4[0]])
                       ]
 
         for test, erwartet in tests_list:

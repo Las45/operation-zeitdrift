@@ -18,14 +18,18 @@ if __name__ == "__main__":  # Datei direkt gestartet (z. B. Run-Knopf in VS Code
     import tests  # noqa: F401  (macht src/ und einsatzzentrale/ importierbar)
 
 # < TODO > Importiere, was du testen willst, z. B.:  from feuerleitung import <modul>
-
+from feuerleitung.mehrziel import zeit_bis_einschlag_s
+from feuerleitung.meldung import Punkt
+from feuerleitung.meldung import Radarmeldung
+import math
 
 class TestM8Schutzobjekt(unittest.TestCase):
     def test_fehler_reproduzieren(self):
-        # < TODO > Arrange: Eingabe festlegen
-        # < TODO > Act:     die verdächtige Funktion aufrufen
-        # < TODO > Assert:  mit dem Wert vergleichen, der richtig wäre (msg= hilft beim Lesen)
-        pass
+        tests_list = [(Radarmeldung(0, -15000, 400, 0), 3000/(400/3.6))]
+        punkt = Punkt(0, -12000)
+        for radarmeldung_idk, loesung in tests_list:
+            with self.subTest():
+                self.assertAlmostEqual(zeit_bis_einschlag_s(radarmeldung_idk, punkt), loesung)
 
 
 if __name__ == "__main__":

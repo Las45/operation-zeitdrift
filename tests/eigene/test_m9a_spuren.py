@@ -17,16 +17,16 @@ if __name__ == "__main__":  # Datei direkt gestartet (z. B. Run-Knopf in VS Code
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
     import tests  # noqa: F401  (macht src/ und einsatzzentrale/ importierbar)
 
-# < TODO > Importiere, was du testen willst, z. B.:  from feuerleitung import <modul>
-
+from feuerleitung.tracking import Track
+from feuerleitung.meldung import Radarmeldung
 
 class TestM9aSpuren(unittest.TestCase):
     def test_fehler_reproduzieren(self):
-        # < TODO > Arrange: Eingabe festlegen
-        # < TODO > Act:     die verdächtige Funktion aufrufen
-        # < TODO > Assert:  mit dem Wert vergleichen, der richtig wäre (msg= hilft beim Lesen)
-        pass
-
+        track1 = Track(1, Radarmeldung(5000, 5000, 400, 180))
+        track1.spur_neu_beginnen(Radarmeldung(5000, 0, 400, 270))
+        track2 = Track(2, Radarmeldung(-5000, 5000, 400, 180))
+        track2.spur_neu_beginnen(Radarmeldung(-5000, 0, 400, 90))
+        self.assertIsNot(track2.spur, track1.spur)
 
 if __name__ == "__main__":
     unittest.main()

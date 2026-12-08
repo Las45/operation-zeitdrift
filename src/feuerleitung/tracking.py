@@ -38,9 +38,11 @@ class Track:
         self.letzte = meldung
 
     def spur_neu_beginnen(
-        self, meldung: Radarmeldung, spur: list[Radarmeldung] = []
-    ) -> None:
+        self, meldung: Radarmeldung, spur: list[Radarmeldung] | None = None
+        ) -> None:
         """Beginnt nach einem Kurswechsel eine neue Spur (optional mit vorhandenen Meldungen)."""
+        if spur is None:
+            spur = []
         spur.append(meldung)
         self.spur = spur
         self.letzte = meldung
@@ -53,9 +55,12 @@ class Tracker:
 
     def __init__(self) -> None:
         self.tracks: dict[int, Track] = {}
+        self._naechste_id = 1
 
     def _neue_id(self) -> int:
-        return len(self.tracks) + 1
+        nummer = self._naechste_id
+        self._naechste_id += 1
+        return nummer
 
     def zuordnen(self, meldungen: list[Radarmeldung]) -> list[tuple[str, int]]:
         """Ordnet die Meldungen eines Scans den Tracks zu.
